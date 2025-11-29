@@ -94,6 +94,7 @@ For a list of free hacking books available for download, go [here](https://githu
 * [Malware Analysis Tutorials: a Reverse Engineering Approach](http://fumalwareanalysis.blogspot.kr/p/malware-analysis-tutorials-reverse.html)
 * [Malware Unicorn Reverse Engineering Tutorial](https://malwareunicorn.org/workshops/re101.html#0)
 * [Lena151: Reversing With Lena](https://archive.org/details/lena151)
+* [DAW Project File Reverse Engineering Guide](DAW-Reverse-Engineering-Guide.md) - Comprehensive workflow for extracting track names, plugin states, and project data from FL Studio, Ableton Live, and Logic Pro files
 
 ## Tools
 ### Disassemblers and debuggers
